@@ -1,0 +1,16 @@
+h1{
+    color:rgb(158, 42, 241);
+}
+p{
+    color:rgb(197, 102, 241);
+    font-size: 30px;
+}
+body{
+    background-color:rgb(193, 173, 248);
+}
+img{
+    width: 300px;
+    height: 400px;
+    border: 10px solid white;
+    border-radius: 40px;
+}
