@@ -13,10 +13,7 @@ body{
    align-content: center;
    background-position: center;
 }
-.texto{
-    color: white;
-    text-align: center;
-    font-size: 90px;
-   font-family: "Lobster Two", sans-serif;
-
+@font-face {
+    font-family:sans-serif
+    src: url('../fonts/san.ttf')');
 }
