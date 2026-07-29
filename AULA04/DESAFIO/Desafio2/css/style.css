@@ -1,0 +1,80 @@
+/* Configurações Globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+  color: #333333;
+}
+
+/* --- SEÇÃO PRINCIPAL (2 COLUNAS) --- */
+.profile-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 colunas iguais */
+  gap: 30px;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  align-items: center; /* Alinha o conteúdo verticalmente */
+}
+
+
+
+/* Estilo das informações textuais */
+.card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-info h1 {
+  font-size: 2.2rem;
+  font-weight: 300;
+  color: #1a2b4c;
+  margin-bottom: 4px;
+}
+
+.card-info h2 {
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  color: #1a2b4c;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.info-grupo {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.info-grupo strong {
+  color: #1a2b4c;
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* Barra de Redes Sociais e Sobre Mim */
+.social-bar {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.social-bar a {
+  margin: 0 10px;
+  color: #1a2b4c;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
